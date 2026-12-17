@@ -1,0 +1,6 @@
+amount,transaction_velocity,distance_from_home,unusual_time,merchant_risk,account_age,failed_attempts,international,device_risk,previous_fraud,spending_deviation,location_risk
+1200,2,10,0,2,365,0,0,2,0,1,2
+95000,15,850,1,9,12,5,1,9,1,8,9
+500,1,3,0,1,900,0,0,1,0,1,1
+25000,10,500,1,8,30,4,1,8,0,7,8
+3000,3,20,0,3,500,0,0,2,0,2,2
