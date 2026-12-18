@@ -111,12 +111,13 @@ with tabs[1]:
         genuine_col, fraud_col = st.columns(2)
 
         def load_sample(class_value):
-            sample_path = ROOT / "data/real/creditcard.csv"
+            sample_path = ROOT / "data/real/sample_transactions.json"
             if not sample_path.exists():
-                st.error("Real dataset not found.")
+                st.error("Sample transaction file not found.")
                 return
-            sample_df = pd.read_csv(sample_path)
-            sample = sample_df[sample_df["Class"] == class_value].iloc[0]
+            with open(sample_path, "r") as sample_file:
+                samples = json.load(sample_file)
+            sample = samples["genuine" if class_value == 0 else "fraud"]
             for feature in features:
                 st.session_state[f"single_{selected}_{feature}"] = float(sample[feature])
 
