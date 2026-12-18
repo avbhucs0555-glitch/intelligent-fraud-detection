@@ -8,7 +8,9 @@ optional XGBoost and SHAP, Streamlit, Plotly and joblib.
 - Logistic Regression, Random Forest, Extra Trees and optional XGBoost
 - Model comparison using precision, recall, F1 and ROC-AUC
 - Single transaction risk prediction
-- CSV batch prediction and download
+- Real Kaggle credit-card fraud dataset support
+- Genuine and fraud sample testing
+- Single transaction prediction and model evaluation
 - Confusion matrix and feature importance dashboard
 
 ## Run
